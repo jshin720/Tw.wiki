@@ -1,26 +1,30 @@
-15won is a clone of the online furniture store called Sixpenny.com, that allows users to create an account, add items into the cart and/or wishlist and also add comments to items.
+20won is a clone of the online furniture store called Sixpenny.com, that allows users to create an account, add items into the cart and/or wishlist and also add comments to items.
 
 1. Hosting on Heroku(11.19.21)
 
-2. New account creation, login, and guest/demo login (11.21.21 2 days)
+2. AWS (11.22.21)
+ * AWS image hosting
+
+3. New account creation, login, and guest/demo login (11.23.21 2 days)
  * Users can sign up, sign in, log out
  * Users can use a demo login to try the site
  * Users can't use certain features without logging in
 
-3. Adding item to the shopping cart (11.23.21 2 days)
+4. Product pages (11.26.21 3 days)
+ * seed db with products
+ * Includes product name, colorway thumbnails, sizes, review average score,
+ * able to cart item - select size and colorway then add to cart
+ * product reviews feature
+
+5. Adding item to the shopping cart (11.28.21 2 days)
  * Logged in users can add item to the cart
  * Users can view the shopping
  * Logged in users can edit existing carts
 
-4. Adding item to the Wish List (11.25.21 2 days)
- * Logged in users can add item to the Wish list
- * Users can view the shopping
- * Logged in users can edit Wish list
+6. Users can leave reviews (11.30.21 2 days) 
+ * User can leave reviews for the products in the store. 
 
-5. Dashboard and Profile (11.27.21 1 day)
- * Users have a private dashboard of the wishlist
-
-6. Users can comment(11.29.21 ) 
- * User can comment on the products in the store. 
+7. Work on CSS for the pages (12.2.21 2days)
+ * Drop down top navigation
 
 7. Production README 
