@@ -38,6 +38,8 @@ Products
 | id           | integer   | not null, primary key |
 | product_name | string    | not null              |
 | type         | integer   | not null              |
+| fill         | string    | not null              |
+| color        | string    | not null              |
 | price        | integer   | not null              |
 | cart_id      | integer   | foreign key, indexed  |
 | review_id    | integer   | foreign key, indexed  |
