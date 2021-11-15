@@ -1,11 +1,11 @@
-Welcome to the FullStackProject wiki!
+20won Design Documents
 
-[backend routes](https://github.com/jshin720/20Won/wiki/backend-routes)
+* [backend routes](https://github.com/jshin720/20Won/wiki/backend-routes)
 
-[frontend routes](https://github.com/jshin720/20Won/wiki/frontend-routes)
+* [frontend routes](https://github.com/jshin720/20Won/wiki/frontend-routes)
 
-[MVP List](https://github.com/jshin720/20Won/wiki/MVP-LIST)
+* [MVP List](https://github.com/jshin720/20Won/wiki/MVP-LIST)
 
-[Sample State](https://github.com/jshin720/20Won/wiki/Sample-State)
+* [Sample State](https://github.com/jshin720/20Won/wiki/Sample-State)
 
-[Schema](https://github.com/jshin720/20Won/wiki/Schema)
+* [Schema](https://github.com/jshin720/20Won/wiki/Schema)
