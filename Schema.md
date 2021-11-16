@@ -1,4 +1,4 @@
-Users
+### Users
 
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
@@ -17,7 +17,7 @@ Users
  * review_id foreign key referencing reviews table primary key
 
 
-Shopping_cart
+### Shopping_cart
 
 | column name | data type |        details        |
 |-------------|:---------:|:---------------------:|
@@ -31,7 +31,7 @@ Shopping_cart
  * product_id foreign key referencing products table primary key
 
 
-Products
+### Products
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
@@ -49,7 +49,7 @@ Products
  * cart_id foreign key referencing carts table primary key
  * review_id foreign key referencing reviews table primary key
 
-reviews
+### reviews
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
