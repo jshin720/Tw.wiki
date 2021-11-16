@@ -31,18 +31,18 @@
  * product_id foreign key referencing products table primary key
 
 
-## Products
+## Furniture
 
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| id           | integer   | not null, primary key |
-| product_name | string    | not null              |
-| type         | integer   | not null              |
-| fill         | string    | not null              |
-| color        | string    | not null              |
-| price        | integer   | not null              |
-| cart_id      | integer   | foreign key, indexed  |
-| review_id    | integer   | foreign key, indexed  |
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| furniture_name | string    | not null              |
+| type           | integer   | not null              |
+| fill           | string    | not null              |
+| color          | string    | not null              |
+| price          | integer   | not null              |
+| cart_id        | integer   | foreign key, indexed  |
+| review_id      | integer   | foreign key, indexed  |
 
  * index on cart_id, unique: true
  * index on review_id, unique: true
