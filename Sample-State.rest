@@ -2,7 +2,7 @@
 
 
 {
-  entities: {
+   entities: {
         users: {
              1: {
                   id: 1,
@@ -12,7 +12,7 @@
                   cart_id: 1,
                   review: [],
                 }
-                },
+               },
         shoppping_carts: {
              1: {
                   id: 1,
@@ -39,7 +39,7 @@
                  stars: 5,
                  reviewer_id: 1,
                  product_id: 3
-               }
+               },
         session: {
                  currentUser: 2
                },
@@ -48,9 +48,10 @@
                  modal: true/false
                },
    
-         errors: 
+         errors: {
                  account_create: 'Required fields cannot be blank.',
                  review_input: 'Review cannot be blank.'
                }
-              }
-      }
+       }
+       
+   }
