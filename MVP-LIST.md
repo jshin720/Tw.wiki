@@ -33,3 +33,6 @@
 
 ### 8. Production README 
 ***
+
+### Bonus
+  > * User will be able to add items to a wishlist
