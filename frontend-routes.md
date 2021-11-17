@@ -11,10 +11,14 @@
       * `cartIndexContainer`
       * `cartindex`
       * `cartindexItem`
-   * `/funiture`
+   * `/furniture`
       * `furnitureIndexContainer`
       * `furnitureIndex`
       * `furnitureIndexItem`
+      * `/furniture/:furnitureId`
+        * `furnitureDetail`
+   * `/reviews`
+       
    * `/checkout`
      * `CheckOutForm`
      * `cartItem`
