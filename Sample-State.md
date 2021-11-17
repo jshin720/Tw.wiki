@@ -1,34 +1,34 @@
 # Sample State
 
-
+```
 {
    entities: {
         users: {
              1: {
                   id: 1,
                   username: sampleUser@gmail.com,
-                  password_digest: ndfsoifion34490345,
-                  session_token: fdhsoh30402340,
-                  cart_id: 1,
+                  passwordDigest: ndfsoifion34490345,
+                  sessionToken: fdhsoh30402340,
+                  cartId: 1,
                   review: [],
                 }
                },
-        shoppping_carts: {
+        shopppingCarts: {
              1: {
                   id: 1,
-                  user: 1,
-                  product: [3,5,7,8,9,4]
+                  quantity: 2,
+                  user_id: 1,
+                  furniture: 4
                 }
                },
-        products: {
+        furniture: {
              1: {
                  id: 3,
-                 product_name: Neva Sectional,
-                 type: 4,
-                 fill: feather-down
-                 color: 'Moon-dust',
-                 price: 4,099,
-                 cart_id: [3],
+                furnitureName: Neva Sectional,
+                 furnitureType: 4,
+                 furnitureFill: feather-down
+                 furnitureColor: 'Moon-dust',
+                 cart_id: [1],
                  review_id: []
                  }
                },
@@ -46,12 +46,12 @@
         ui:    {
                  loading: true/false,
                  modal: true/false
-               },
-   
-         errors: {
-                 account_create: 'Required fields cannot be blank.',
-                 review_input: 'Review cannot be blank.'
                }
-       }
-       
+             }
+   
+  errors: {
+           account_create: 'Required fields cannot be blank.',
+           review_input: 'Review cannot be blank.'
+        } 
    }
+```
