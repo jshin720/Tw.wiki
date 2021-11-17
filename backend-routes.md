@@ -17,12 +17,13 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `shopping_cart`
+### `orders`
 ***
-* `GET /api/carts/:id` - returns a shopping_cart
-* `POST /api/carts` - create a shopping_cart
-* `PATCH /api/carts` - updates a shopping_cart - it will add or remove items
-* `DELETE /api/carts` - deletes the shopping_cart
+* `GET /api/orders/` - returns all order
+* `GET /api/orders/:id` - returns specific order
+* `POST /api/orders` - create an orders 
+* `PATCH /api/orders/:id` - updates an specific order - quantity
+* `DELETE /api/orders/:id` - deletes an specific order 
 
 ### `furniture`
 ***
