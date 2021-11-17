@@ -1,12 +1,14 @@
 # Frontend Routes
 
 * `/`
+ * `/login`
+    * `SessionForm`
+ * `/signup`
+    * `CreateUserForm`
  * `Homepage`
    * `Navigation`
     * `/account`
       * `accountforms`
-      * `login`
-      * `signup`
    * `/shopping_cart`
       * `cartIndexContainer`
       * `cartindex`
@@ -17,8 +19,8 @@
       * `furnitureIndexItem`
       * `/furniture/:furnitureId`
         * `furnitureDetail`
-   * `/reviews`
-       
+         * `reviewsComponent`
+            * `createReviewForm`
    * `/checkout`
      * `CheckOutForm`
      * `cartItem`
