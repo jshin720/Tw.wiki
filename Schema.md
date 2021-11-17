@@ -23,7 +23,7 @@
 | `updated_at`   |   datetime  |        not null       |
 
  * index on `user_id`, unique: true
- * index on `product_id`, unique: true
+ * index on `product_id`
  * `user_id` foreign key referencing user table primary key
  * `product_id` foreign key referencing products table primary key
 
@@ -76,6 +76,6 @@
 | `updated_at`   | datetime  |        not null       |
 
  * index on `user_id`, unique: true
- * index on `product_id`, unique: true
+ * index on `product_id`
  * `user_id` foreign key referencing user table primary key
  * `product_id` foreign key referencing products table primary key
