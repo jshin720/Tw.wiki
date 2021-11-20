@@ -1,4 +1,4 @@
-20won Design Documents
+Twentywon Design Documents
 
 * [backend routes](https://github.com/jshin720/20Won/wiki/backend-routes)
 
