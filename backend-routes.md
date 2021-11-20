@@ -33,7 +33,9 @@
 
 ### `reviews`
 ***
-* `POST /api/reviews` - creates a review
-* `GET /api/reviews` - returns reviews  
+* `GET /api/reviews` - returns reviews
+* `GET /api/furniture/:id/reviews` - returns all reviews for a specific furniture
+* `POST /api/furniture/:id/reviews` - creates a review for a specific furniture
+* `DELETE /api/furniture/:id/reviews/:id` - creates a review for a specific furniture
 
 
