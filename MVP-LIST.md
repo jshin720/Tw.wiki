@@ -1,8 +1,8 @@
-# 20won 
+# TwentyWon 
 
 ***
 
-20won is a clone of the online furniture store called Sixpenny.com, that allows users to create an account, add items or remove items into or out of the cart. Also users can add reviewers to items. As a bonus user can have add or remove item into or out of a wishlist
+TwentyWon is a clone of the online furniture store called Sixpenny.com, that allows users to create an account, add items or remove items into or out of the cart. Also users can add reviewers to items. As a bonus user can have add or remove item into or out of a wishlist
 
 ### 1. Hosting on Heroku(11.19.21)
 
