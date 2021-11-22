@@ -19,8 +19,6 @@
 | `quantity`              | integer   |        not null       |
 | `user_id`               | integer   | not null, foreign key |
 | `furniture_id`          | integer   | not null, foreign key |
-| `furniture_name`        | string    | not null              |
-| `furniture_description` | string    | not null              |
 | `created_at`            | datetime  |        not null       |
 | `updated_at`            | datetime  |        not null       |
 
@@ -38,7 +36,7 @@
 | `furniture_name`  | string    | not null              |
 | `furniture_type`  | integer   | not null              |
 | `furniture_color` | string    | not null              |
-
+| `furniture_description` | string    | not null        |
 
  * index on `cart_id`, unique: true
  * index on `review_id`
@@ -72,7 +70,6 @@
 | `user_id`               | integer   | not null, foreign key |
 | `furniture_id`          | integer   | not null, foreign key |
 | `furniture_name`        | string    | not null              |
-| `furniture_description` | string    | not null              |
 | `created_at`            | datetime  |        not null       |
 | `updated_at`            | datetime  |        not null       |
 
