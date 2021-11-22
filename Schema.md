@@ -34,7 +34,7 @@
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
 | `furniture_name`  | string    | not null              |
-| `furniture_type`  | integer   | not null              |
+| `furniture_type`  | string    | not null              |
 | `furniture_color` | string    | not null              |
 | `furniture_description` | string    | not null        |
 
