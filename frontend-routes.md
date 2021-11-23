@@ -9,7 +9,7 @@
    * `Navigation`
     * `/account`
       * `accountforms`
-   * `/shopping_cart`
+   * `/order`
       * `cartIndexContainer`
       * `cartindex`
       * `cartindexItem`
