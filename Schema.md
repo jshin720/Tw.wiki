@@ -11,7 +11,7 @@
  * index on `session_token`, unique: true
 
 
-## `orders`
+## `shopping_cart`
 
 | column name             | data type |        details        |
 |-------------------------|-----------|:---------------------:|
