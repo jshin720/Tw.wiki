@@ -13,7 +13,7 @@
                   review: [],
                 }
                },
-        shopping_cart: {
+        orders: {
              1: {
                   id: 1,
                   quantity: 2,
