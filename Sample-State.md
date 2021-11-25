@@ -6,7 +6,7 @@
         users: {
              1: {
                   id: 1,
-                  username: sampleUser@gmail.com,
+                  email: sampleUser@gmail.com,
                   passwordDigest: ndfsoifion34490345,
                   sessionToken: fdhsoh30402340,
                   cartId: 1,
